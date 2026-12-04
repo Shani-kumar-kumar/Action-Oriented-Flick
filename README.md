@@ -495,6 +495,9 @@ http://127.0.0.1:5000/api/health
 
 - **Project Name:** Action Oriented Flick
 - **Author:** Shani kumar
+              Anurag Gupta
+              Ranjeet kumar
+              Satyaprakash
 - **Context:** AI/ML 3rd-Year Project
 
 ## License
