@@ -133,7 +133,8 @@ Action-Oriented-Flick/
 │   │   └── app.js
 │   ├── assets/
 │   │   ├── images/
-│   │   │   └── hero-ai-sign-language.png
+│   │   │   ├── hero-ai-sign-language.png
+│   │   │   └── hero-hand-gesture.jpg
 │   │   └── icons/
 │   └── pages/
 ├── tests/
@@ -500,6 +501,4 @@ http://127.0.0.1:5000/api/health
               'Satyaprakash'.
 - **Context:** AI/ML 3rd-Year Project
 
-## License
 
-This project is provided under the MIT License. You may use, modify, and distribute the code with attribution. If this repository is published publicly, add a dedicated `LICENSE` file containing the full MIT License text.

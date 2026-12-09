@@ -919,16 +919,19 @@ td {
 }
 
 @keyframes scan {
+
   0%,
   100% {
     transform: translateY(-8px);
   }
+
   50% {
     transform: translateY(8px);
   }
 }
 
 @media (prefers-reduced-motion: reduce) {
+
   *,
   *::before,
   *::after {
@@ -939,6 +942,7 @@ td {
 }
 
 @media (max-width: 1040px) {
+
   .hero,
   .recognition-grid,
   .speech-grid,
